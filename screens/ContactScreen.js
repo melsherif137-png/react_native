@@ -192,14 +192,14 @@ const styles = StyleSheet.create({
     color: "#212529",
   },
   inputFocused: { borderColor: "#27ae60", borderWidth: 1.5 },
-  inputError: { borderColor: "#dc3545", borderWidth: 1.5 }, // لون أحمر عند الخطأ
+  inputError: { borderColor: "#dc3545", borderWidth: 1.5 },
   errorText: {
     color: "#dc3545",
     fontSize: 12,
     marginTop: -15,
     marginBottom: 15,
     fontWeight: "600",
-  }, // نص الخطأ تحت الـ Input
+  },
   textArea: { height: 100, textAlignVertical: "top", paddingTop: 12 },
   buttonContainer: { marginTop: 10 },
 });

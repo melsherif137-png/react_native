@@ -99,7 +99,6 @@ const styles = StyleSheet.create({
     borderRadius: 14,
     overflow: "hidden",
 
-    // shadow (iOS + Android)
     shadowColor: "#000",
     shadowOpacity: 0.3,
     shadowRadius: 6,

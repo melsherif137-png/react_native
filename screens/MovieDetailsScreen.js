@@ -55,7 +55,6 @@ export default function MovieDetailsScreen({ route, navigation }) {
 
         <Text style={styles.meta}>⭐ {movie.rating?.average || "N/A"}</Text>
 
-        {/* ❤️ Favorite Button */}
         <TouchableOpacity
           style={[styles.btn, isFavorite && { backgroundColor: "#e74c3c" }]}
           onPress={() =>
